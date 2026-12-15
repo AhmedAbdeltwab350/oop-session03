@@ -1,0 +1,15 @@
+/Users/ahmedabdetoab/Projects/oop03Assinment/oop03Assinment/bin/Debug/net7.0/oop03Assinment
+/Users/ahmedabdetoab/Projects/oop03Assinment/oop03Assinment/bin/Debug/net7.0/oop03Assinment.deps.json
+/Users/ahmedabdetoab/Projects/oop03Assinment/oop03Assinment/bin/Debug/net7.0/oop03Assinment.runtimeconfig.json
+/Users/ahmedabdetoab/Projects/oop03Assinment/oop03Assinment/bin/Debug/net7.0/oop03Assinment.dll
+/Users/ahmedabdetoab/Projects/oop03Assinment/oop03Assinment/bin/Debug/net7.0/oop03Assinment.pdb
+/Users/ahmedabdetoab/Projects/oop03Assinment/oop03Assinment/obj/Debug/net7.0/oop03Assinment.csproj.AssemblyReference.cache
+/Users/ahmedabdetoab/Projects/oop03Assinment/oop03Assinment/obj/Debug/net7.0/oop03Assinment.GeneratedMSBuildEditorConfig.editorconfig
+/Users/ahmedabdetoab/Projects/oop03Assinment/oop03Assinment/obj/Debug/net7.0/oop03Assinment.AssemblyInfoInputs.cache
+/Users/ahmedabdetoab/Projects/oop03Assinment/oop03Assinment/obj/Debug/net7.0/oop03Assinment.AssemblyInfo.cs
+/Users/ahmedabdetoab/Projects/oop03Assinment/oop03Assinment/obj/Debug/net7.0/oop03Assinment.csproj.CoreCompileInputs.cache
+/Users/ahmedabdetoab/Projects/oop03Assinment/oop03Assinment/obj/Debug/net7.0/oop03Assinment.dll
+/Users/ahmedabdetoab/Projects/oop03Assinment/oop03Assinment/obj/Debug/net7.0/refint/oop03Assinment.dll
+/Users/ahmedabdetoab/Projects/oop03Assinment/oop03Assinment/obj/Debug/net7.0/oop03Assinment.pdb
+/Users/ahmedabdetoab/Projects/oop03Assinment/oop03Assinment/obj/Debug/net7.0/oop03Assinment.genruntimeconfig.cache
+/Users/ahmedabdetoab/Projects/oop03Assinment/oop03Assinment/obj/Debug/net7.0/ref/oop03Assinment.dll
